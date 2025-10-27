@@ -29,6 +29,6 @@ for result in results:
                     cv2.FONT_HERSHEY_SIMPLEX, 0.9, (255, 0, 0), 2)
 
 cv2.imshow("Result", frame)
-cv2.imwrite('output.png', frame)
+cv2.imwrite('outputs/output.png', frame)
 cv2.waitKey(0)
 cv2.destroyAllWindows()
